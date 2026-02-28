@@ -1,0 +1,5 @@
+# Minimal - for normal PDFs with text (fast first install ~1 min)
+pdfplumber>=0.10.0
+edge-tts>=6.1.0
+PyMuPDF>=1.23.0
+deep-translator>=1.11.0
